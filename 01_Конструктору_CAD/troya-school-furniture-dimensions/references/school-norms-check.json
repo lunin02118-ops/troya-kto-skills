@@ -1,0 +1,3271 @@
+{
+ "schema": "troya-school-norms-check/1",
+ "builtAt": "2026-11-22",
+ "basedOn": {
+  "snapshotOf": "Система_библиотеки_КД_TROYA/01_Программа/src/school-norms.js",
+  "snapshotSha256": "3dc0f55fab80a3e2ace2af890229dec757c2bb3d2f33c6f3ae5192540cdad26a",
+  "asOf": "2026-10-17",
+  "version": "1.0.2"
+ },
+ "rules": [
+  "Системы не смешивать: значение берётся из одной названной системы.",
+  "Шаблон пространства для ног ставят на пол между опорами, верхний конец — на передней кромке стола. Боковые опоры (ножки, рамы) шаблону не мешают; мешает то, что стоит во внутреннем пространстве: экран (царга), перекладины, траверсы, рама под крышкой, крючки и полки между опорами.",
+  "Форма шаблона своя у каждой нормы: EN 1729-1 рис. А.8 — ступенька, ГОСТ 35278-2025 рис. 3 — трапеция, ГОСТ 11015-93 — ступенька со скосом. Значения одной нормы в форме другой не рисовать.",
+  "Шаблон не сдвигать вперёд кромки, пока не перестанет задевать: сдвиг и есть недостающая глубина.",
+  "Регулируемый стол проверять в каждом положении (каждая группа отдельно).",
+  "Допуск шаблона (ГОСТ 35278: ±1 мм) — не допуск мебели."
+ ],
+ "markets": {
+  "RF": {
+   "label": "Россия",
+   "systems": [
+    "rf_gost2026"
+   ],
+   "reference": [
+    "historical_gost93"
+   ],
+   "legroom": [
+    "gost35278"
+   ],
+   "legroomReference": [
+    "gost11015"
+   ],
+   "note": "ГОСТ 35278-2025 в РФ с 01.08.2026 (заменил ГОСТ 11015-93), стулья — ГОСТ 11016-2024 с 01.11.2025. ГОСТ 11015-93 для РФ — только справка, но в перечне к ТР ТС 025/2012 (ред. 08.01.2025) пока он, а не 35278-2025. Санитарные правила РФ — СП 2.4.2.4283-26 с 01.09.2026 (мебель по росту, размеры по ТР ТС 025/2012, цветовая маркировка) и СанПиН 1.2.3685-21 табл. 6.2 (размеры 00–6) — сверка отдельно."
+  },
+  "RK": {
+   "label": "Казахстан",
+   "systems": [
+    "rk_gost93",
+    "rk_en2019"
+   ],
+   "legroom": [
+    "gost11015",
+    "en1729"
+   ],
+   "sanitary": "sanitary76",
+   "note": "В РК действуют ГОСТ 11015-93 / 11016-93 и СТ РК EN 1729-1-2019 — это две разные системы, систему берут из ТЗ. ГОСТ 35278-2025 и 11016-2024 в РК не введены. ДСМ-76 (прил. 5) — 6 групп, санитарная сверка отдельно."
+  },
+  "EU": {
+   "label": "Европа",
+   "systems": [
+    "eu_en2015"
+   ],
+   "legroom": [
+    "en1729"
+   ],
+   "note": "EN 1729-1:2015 + AC:2016. EN 1729-1:2026 ратифицирован 16.11.2026, выход по плану 23.12.2026 — после выхода сверить значения и статус."
+  }
+ },
+ "status": {
+  "asOf": "2026-11-22",
+  "report": "08_Проверки_и_аудиты/Нормы_шаблонов_ARco_Duo_2026-11-22/Нормы/проверка_статусов_2026-11-22.md (Система_библиотеки_КД_TROYA)",
+  "items": [
+   {
+    "doc": "ГОСТ 35278-2025",
+    "RF": "действует с 01.08.2026 (792-ст), заменил 11015-93 и 19549-93",
+    "RK": "Принят в МГС (не введен)",
+    "TRTS025": "нет в перечне",
+    "url": [
+     "https://protect.gost.ru/gost/details/7facd503-6b98-4e48-b005-ff9d96f1daf5",
+     "https://new-shop.ksm.kz/catalog/document/76942/"
+    ]
+   },
+   {
+    "doc": "ГОСТ 11015-93",
+    "RF": "заменён",
+    "RK": "действует с 01.08.2014",
+    "TRTS025": "в перечне, поз. 21",
+    "url": [
+     "https://new-shop.ksm.kz/catalog/document/35584/",
+     "https://adilet.zan.kz/rus/docs/H12EK000189"
+    ]
+   },
+   {
+    "doc": "ГОСТ 11016-2024",
+    "RF": "действует с 01.11.2025 (1450-ст), заменил 11016-93",
+    "RK": "Принят в МГС (не введен)",
+    "TRTS025": "нет в перечне",
+    "url": [
+     "https://protect.gost.ru/gost/details/87637637-763f-4864-be70-a297f39547b5",
+     "https://new-shop.ksm.kz/catalog/document/76154/"
+    ]
+   },
+   {
+    "doc": "ГОСТ 11016-93",
+    "RF": "заменён",
+    "RK": "действует",
+    "TRTS025": "в перечне, поз. 22",
+    "url": [
+     "https://new-shop.ksm.kz/catalog/document/35585/"
+    ]
+   },
+   {
+    "doc": "СТ РК EN 1729-1-2019",
+    "RK": "действует с 01.07.2020",
+    "url": [
+     "https://new-shop.ksm.kz/catalog/document/70815/"
+    ]
+   },
+   {
+    "doc": "EN 1729-1:2015+AC:2016",
+    "EU": "действует; EN 1729-1:2026 ратифицирован 16.11.2026, не опубликован, выход по плану 23.12.2026",
+    "url": [
+     "https://standards.iteh.ai/catalog/standards/cen/b319ec03-6317-4928-9fe8-780ebaa7d57e/pren-1729-1"
+    ]
+   },
+   {
+    "doc": "ГОСТ 22046-2016 / 22046-2026",
+    "RF": "2016 до 01.07.2027; 2026 принят 694-ст, вводится 01.07.2027",
+    "RK": "2016 действует; 2026 в каталоге нет",
+    "url": [
+     "https://protect.gost.ru/gost/details/a495b778-f177-4359-b07f-f096a710f4e2"
+    ]
+   },
+   {
+    "doc": "СП 2.4.2.4283-26",
+    "RF": "с 01.09.2026 до 01.09.2032, заменил СП 2.4.3648-20; мебель — п. 16 пп. 3, п. 27 пп. 7, ГОСТ не назван",
+    "url": [
+     "http://publication.pravo.gov.ru/document/0001202606020083"
+    ]
+   },
+   {
+    "doc": "СанПиН 1.2.3685-21",
+    "RF": "до 01.03.2027; табл. 6.2 — размеры 00–6, размера 7 и норм места для ног нет",
+    "url": [
+     "https://www.consultant.ru/document/cons_doc_LAW_375839/"
+    ]
+   },
+   {
+    "doc": "Перечень к ТР ТС 025/2012",
+    "EAEU": "решение Коллегии ЕЭК № 189, ред. 08.01.2025 (№ 80 от 09.07.2024); решений 2025–2026 о мебельных перечнях не найдено",
+    "url": [
+     "https://adilet.zan.kz/rus/docs/H12EK000189"
+    ]
+   }
+  ]
+ },
+ "legroom": {
+  "gost11015": {
+   "title": "ГОСТ 11015-93 (ИСО 5970-79) с Изм. № 1",
+   "sourceId": "gost11015",
+   "sourceSha256": "487e0e17dd1a73ef1a00d355d55112888e80e233dc7bd74189a0313e19c1bebe",
+   "where": "п. 2.2, табл. 2 (h2, h3, t2, t3, b2) — PDF стр. 2–3; рисунок под табл. 2 (вид сбоку) — PDF стр. 3; прил. (ИСО 5970, рекомендуемое) — h4, PDF стр. 7; п. 2.5 — регулируемые столы, PDF стр. 4",
+   "shape": "ступень + скос",
+   "vertices": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     "h2"
+    ],
+    [
+     "t2",
+     "h2"
+    ],
+    [
+     "t2",
+     "h3"
+    ],
+    [
+     "t3",
+     "h4"
+    ],
+    [
+     "t3",
+     0
+    ]
+   ],
+   "definitions": {
+    "h2": "от пола до нижней кромки элементов, выступающих под крышкой у её края (не менее)",
+    "h3": "от пола до элементов, выступающих над коленями (не менее)",
+    "t2": "от края стола до элементов, выступающих перед коленями (не менее)",
+    "t3": "от края стола до элементов, выступающих над стопой (не менее)",
+    "h4": "высота пространства для вытянутых ног — есть на рисунке, значения только в прил. ИСО 5970 для номеров 1–6",
+    "b2": "расстояние между опорными элементами на одно место (не менее)"
+   },
+   "groups": {
+    "1": {
+     "h2": 350,
+     "h3": 350,
+     "t2": 300,
+     "t3": 400,
+     "h4": 250,
+     "b2": 420
+    },
+    "2": {
+     "h2": 410,
+     "h3": 350,
+     "t2": 300,
+     "t3": 400,
+     "h4": 250,
+     "b2": 420
+    },
+    "3": {
+     "h2": 470,
+     "h3": 400,
+     "t2": 300,
+     "t3": 400,
+     "h4": 300,
+     "b2": 420
+    },
+    "4": {
+     "h2": 530,
+     "h3": 400,
+     "t2": 350,
+     "t3": 400,
+     "h4": 300,
+     "b2": 420
+    },
+    "5": {
+     "h2": 590,
+     "h3": 450,
+     "t2": 400,
+     "t3": 450,
+     "h4": 350,
+     "b2": 450
+    },
+    "6": {
+     "h2": 650,
+     "h3": 500,
+     "t2": 400,
+     "t3": 450,
+     "h4": 350,
+     "b2": 450
+    },
+    "7": {
+     "h2": 710,
+     "h3": 550,
+     "t2": 400,
+     "t3": 450,
+     "h4": null,
+     "b2": 450
+    }
+   },
+   "regulated": {
+    "clause": "п. 2.5",
+    "text": "h1 и h2 меняются по табл. 2; остальные размеры: в столах 3–7 и 5–7 — как у номера 7, в столах 3–5 — как у номера 5",
+    "ranges": {
+     "3-7": 7,
+     "5-7": 7,
+     "3-5": 5
+    },
+    "perGroup": [
+     "h2"
+    ]
+   },
+   "placement": "Метод установки шаблона в ГОСТ 11015-93 не описан: размеры заданы как расстояния до элементов, выступающих под крышкой. Проверять по методу EN / ГОСТ 35278 (шаблон между опорами) и оговаривать это.",
+   "gaps": [
+    "h4 для номера 7 не задан нигде — принятое значение указывать как допущение, не как норму"
+   ]
+  },
+  "gost35278": {
+   "title": "ГОСТ 35278-2025",
+   "sourceId": "gost35278",
+   "sourceSha256": "d1d38465693aa8e850cea1a4bd335aa27ea929142875cb48c1577c1495dcd94e",
+   "where": "п. 4.1.4, рис. 3 — PDF стр. 7; табл. 1 — PDF стр. 8; табл. 2 (h1, t1, w1, ширина между опорами) — PDF стр. 8–9; п. 4.1.5 — PDF стр. 8",
+   "shape": "трапеция",
+   "vertices": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     "h2"
+    ],
+    [
+     "t2",
+     "h4"
+    ],
+    [
+     "t3",
+     0
+    ]
+   ],
+   "definitions": {
+    "h2": "высота пространства для ног по передней кромке крышки",
+    "h4": "высота задней поверхности пространства для ног (на глубине t2)",
+    "t2": "глубина верхней поверхности",
+    "t3": "глубина нижней поверхности (по полу)"
+   },
+   "groups": {
+    "1": {
+     "h2": 350,
+     "h4": 250,
+     "t2": 300,
+     "t3": 400
+    },
+    "2": {
+     "h2": 410,
+     "h4": 250,
+     "t2": 300,
+     "t3": 400
+    },
+    "3": {
+     "h2": 470,
+     "h4": 300,
+     "t2": 300,
+     "t3": 400
+    },
+    "4": {
+     "h2": 530,
+     "h4": 300,
+     "t2": 350,
+     "t3": 400
+    },
+    "5": {
+     "h2": 590,
+     "h4": 350,
+     "t2": 400,
+     "t3": 450
+    },
+    "6": {
+     "h2": 650,
+     "h4": 350,
+     "t2": 400,
+     "t3": 450
+    },
+    "7": {
+     "h2": 700,
+     "h4": 350,
+     "t2": 400,
+     "t3": 450
+    }
+   },
+   "templateTolerance": 1,
+   "otherSizesByAgreement": "табл. 1, примеч. 2: по согласованию с заказчиком допускаются другие размеры шаблонов",
+   "legWidthPerSeat": {
+    "min": 500,
+    "reducedByAgreement": {
+     "groups": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "min": 450
+    },
+    "where": "табл. 2, сноска 4) — снижение до 450 только для групп 1–4"
+   },
+   "regulated": {
+    "clause": "п. 4.1.5",
+    "text": "регулируемые столы должны соответствовать размерам каждой отдельной ростовой группы (табл. 1 и 2)"
+   },
+   "placement": "шаблон на полу, верхняя кромка на одной линии с передней кромкой стола со стороны сидящего, шаблон между опорами (во внутреннем пространстве); при оценке группы столов допускается частичное пересечение",
+   "trap": "табл. 4 и 8 того же стандарта — для других типов столов (высокие стулья и др.), не путать с табл. 1"
+  },
+  "en1729": {
+   "title": "СТ РК EN 1729-1-2019 (IDT EN 1729-1:2015 + AC:2016)",
+   "sourceId": "en1729",
+   "sourceSha256": "c4c31f2d7d30282d8b894e00ceb96233c3b60da28fe017e2cfb7461c81672520",
+   "where": "прил. А, п. А.3, рис. А.8 — PDF стр. 18; табл. А.3 — PDF стр. 19; табл. А.2 (h1, t1, w1, ширина) — PDF стр. 17",
+   "shape": "ступенчатый",
+   "vertices": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     "h2"
+    ],
+    [
+     "t2",
+     "h2"
+    ],
+    [
+     "t2",
+     "h4"
+    ],
+    [
+     "t3",
+     "h4"
+    ],
+    [
+     "t3",
+     0
+    ]
+   ],
+   "definitions": {
+    "h2": "высота места для ног перед столом",
+    "h4": "высота задней части места для ног",
+    "t2": "глубина верхней части",
+    "t3": "глубина нижней части"
+   },
+   "groups": {
+    "0": {
+     "h2": 325,
+     "h4": 275,
+     "t2": 300,
+     "t3": 400
+    },
+    "1": {
+     "h2": 380,
+     "h4": 325,
+     "t2": 300,
+     "t3": 400
+    },
+    "2": {
+     "h2": 440,
+     "h4": 375,
+     "t2": 300,
+     "t3": 400
+    },
+    "3": {
+     "h2": 495,
+     "h4": 420,
+     "t2": 300,
+     "t3": 400
+    },
+    "4": {
+     "h2": 545,
+     "h4": 465,
+     "t2": 400,
+     "t3": 500
+    },
+    "5": {
+     "h2": 610,
+     "h4": 520,
+     "t2": 400,
+     "t3": 500
+    },
+    "6": {
+     "h2": 665,
+     "h4": 565,
+     "t2": 400,
+     "t3": 500
+    },
+    "7": {
+     "h2": 725,
+     "h4": 620,
+     "t2": 400,
+     "t3": 500
+    }
+   },
+   "legWidthPerSeat": {
+    "min": 500,
+    "reducedIfTeachingRequires": 450,
+    "where": "табл. А.2, сноска c"
+   },
+   "placement": "шаблон основанием на полу, верхний конец на одной линии с передним краем стола, проходя между ножками стола; перекрытие шаблонов допустимо для группы столов"
+  }
+ },
+ "sources": {
+  "gost11015": {
+   "id": "gost11015",
+   "title": "ГОСТ 11015-93",
+   "edition": "С Изменением №1",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_В_Эргономика_и_Ростовые_группы\\GOST_11015-93_school_tables_cntd_searchable.pdf",
+   "sha256": "487e0e17dd1a73ef1a00d355d55112888e80e233dc7bd74189a0313e19c1bebe",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "active",
+     "url": "https://new-shop.ksm.kz/catalog/document/35584/",
+     "checkedAt": "2026-10-17",
+     "effectiveFrom": "2014-08-01",
+     "order": "Приказ КТРМ МИНТ РК от 30.04.2014 № 95-од",
+     "note": "В перечне стандартов к ТР ТС 025/2012 (решение Коллегии ЕЭК № 189), разд. II, п. 21"
+    },
+    "RF": {
+     "status": "replaced",
+     "url": "https://protect.gost.ru/gost/details/a3e6346f-d5da-465c-bed9-ac85ce111485",
+     "checkedAt": "2026-10-17",
+     "replacedFrom": "2026-08-01",
+     "replacedBy": "ГОСТ 35278-2025"
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/35584/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately.",
+   "printNote": "Табл. 1 (п. 2.1, PDF стр. 2): у № 6 напечатано «Св. 1750» без «до 1850»; граница 1850 следует из № 7 «Св. 1850». Табл. 2: h1 — «не менее». Допуски ±10 — только в рекомендуемом приложении (ИСО 5970-79), это не производственные допуски."
+  },
+  "gost11016": {
+   "id": "gost11016",
+   "title": "ГОСТ 11016-93",
+   "edition": "С Изменениями №1, №2",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_В_Эргономика_и_Ростовые_группы\\GOST_11016-93_school_chairs_full_cntd.pdf",
+   "sha256": "e36b4ba17d87852a55f980368ed02bf5be9c67a7708eac039cd494a3dee1e30b",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "active",
+     "url": "https://new-shop.ksm.kz/catalog/document/35585/",
+     "checkedAt": "2026-10-17",
+     "effectiveFrom": "2022-06-10",
+     "order": "Приказ КТРМ МТИ РК от 02.06.2022 № 186-НҚ"
+    },
+    "RF": {
+     "status": "replaced",
+     "url": "https://protect.gost.ru/gost/details/c94337d3-a061-4231-ba33-883dccb6c5d9",
+     "checkedAt": "2026-10-17",
+     "replacedFrom": "2025-11-01",
+     "replacedBy": "ГОСТ 11016-2024"
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/35585/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately.",
+   "printNote": "Табл. 1 (п. 2.1, PDF стр. 2): у № 6 напечатано «Св. 1750» без «до 1850». Табл. 2: h5 — одиночное значение без допуска; t4 — «допускается отклонение минус 20 мм»."
+  },
+  "gost35278": {
+   "id": "gost35278",
+   "title": "ГОСТ 35278-2025",
+   "edition": "ГОСТ 35278-2025",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_В_Эргономика_и_Ростовые_группы\\GOST_35278-2025_school_tables.pdf",
+   "sha256": "d1d38465693aa8e850cea1a4bd335aa27ea929142875cb48c1577c1495dcd94e",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "not_introduced",
+     "url": "https://new-shop.ksm.kz/catalog/document/76942/",
+     "checkedAt": "2026-10-17",
+     "note": "ПРИНЯТ В МГС (НЕ ВВЕДЕН), регистрация 16.04.2026; Казахстан голосовал «за» (предисловие, PDF стр. 2)"
+    },
+    "RF": {
+     "status": "active",
+     "url": "https://protect.gost.ru/gost/details/7facd503-6b98-4e48-b005-ff9d96f1daf5",
+     "checkedAt": "2026-10-17",
+     "effectiveFrom": "2026-08-01",
+     "order": "Приказ Росстандарта № 792-ст от 24.07.2025, с правом досрочного применения",
+     "replaces": [
+      "ГОСТ 11015-93",
+      "ГОСТ 19549-93"
+     ]
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/76942/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately.",
+   "correction": {
+    "publication": "ИУС 6-2026",
+    "officialStatusUrl": "https://protect.gost.ru/gost/changesdetails/656a862f-340a-46f2-906b-6868458da68d",
+    "effectiveFrom": "2026-06-17",
+    "contentVerified": false,
+    "note": "Official status confirms correction; separate correction scan not acquired. Base table values are verified, current correction content requires confirmation."
+   },
+   "equivalence": "NEQ к EN 1729-1:2015/AC:2016 (предисловие, PDF стр. 2): соответствие EN по значениям этого ГОСТ не заявляется"
+  },
+  "gost11016_2024": {
+   "id": "gost11016_2024",
+   "title": "ГОСТ 11016-2024",
+   "edition": "С поправкой ИУС 6-2025: добавлен Азербайджан в таблицу согласования, PDF стр.5; размеры не изменены",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_В_Эргономика_и_Ростовые_группы\\GOST_11016-2024_school_chairs_official.pdf",
+   "sha256": "4fb65a4ed3424229131c44103857ed28d31b6b312dd1db0023cad73ed1f9d443",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "not_introduced",
+     "url": "https://new-shop.ksm.kz/catalog/document/76154/",
+     "checkedAt": "2026-10-17",
+     "note": "ПРИНЯТ В МГС (НЕ ВВЕДЕН); Казахстана нет в таблице голосования (предисловие, PDF стр. 2)"
+    },
+    "RF": {
+     "status": "active",
+     "url": "https://protect.gost.ru/gost/details/87637637-763f-4864-be70-a297f39547b5",
+     "checkedAt": "2026-10-17",
+     "effectiveFrom": "2025-11-01",
+     "order": "Приказ Росстандарта № 1450-ст от 14.10.2024",
+     "replaces": [
+      "ГОСТ 11016-93"
+     ]
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/76154/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately.",
+   "downloadUrl": "https://files.stroyinf.ru/Data/837/83723.pdf",
+   "downloadedProvenancePath": "<WORK>\\99_Служебное\\Система_библиотеки_КД_TROYA\\Нормативная_проверка_2026-10-14\\norms-sol\\GOST_11016-2024_official_scan.pdf",
+   "equivalence": "NEQ к EN 1729-1:2015 (предисловие, PDF стр. 2): соответствие EN по значениям этого ГОСТ не заявляется"
+  },
+  "en1729": {
+   "id": "en1729",
+   "title": "СТ РК EN 1729-1-2019 / EN 1729-1:2015",
+   "edition": "IDT EN 1729-1:2015/AC+A1:2016 — так на титуле и в предисловии СТ РК (PDF стр. 1–2). Изменения A1 к части 1 в каталогах не найдено, у части 1 есть только поправка AC:2016 (толкование: «A1» в обозначении — вероятно, опечатка)",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_Е_Национальные_стандарты_СТ_РК\\ST_RK_EN_1729-1-2019_school_tables_chairs_rus.pdf",
+   "sha256": "c4c31f2d7d30282d8b894e00ceb96233c3b60da28fe017e2cfb7461c81672520",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "active",
+     "url": "https://new-shop.ksm.kz/catalog/document/70815/",
+     "checkedAt": "2026-10-17",
+     "effectiveFrom": "2020-07-01",
+     "order": "Приказ КТРМ МТИ РК от 11.10.2019 № 376-од"
+    },
+    "RF": {
+     "status": "not_adopted",
+     "url": "https://protect.gost.ru/gost/?search=1729-1",
+     "checkedAt": "2026-10-17",
+     "note": "Прямо не принят (поиск в фонде Росстандарта). ГОСТ 35278-2025 и ГОСТ 11016-2024 учитывают EN 1729-1 со степенью NEQ"
+    },
+    "EU": {
+     "status": "active",
+     "url": "https://standards.iteh.ai/catalog/standards/cen/6a3b5b50-0be4-4271-8587-a88afe2c3a1b/en-1729-1-2015",
+     "checkedAt": "2026-10-17",
+     "edition": "EN 1729-1:2015 + AC:2016 (с 06.07.2016); BSI — «Current, Under Review». Пересмотр — FprEN 1729-1: формальное голосование CEN с 20.08.2026 (стадия 5020), план публикации 10.12.2026; приложения C–E будут переставлены"
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/70815/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately.",
+   "printNote": "Цвет размера 6 в русском тексте: «Синий» (табл. A.1) и «Голубой» (табл. A.2, C.1) — дефект перевода. t4 для размеров 0–2 — «не прим.» при допуске ±15 (табл. A.1). Строка γ подписана «Наклон сиденья», по определению — угол сиденье–спинка. Оригинала EN на английском в нормативной базе нет."
+  },
+  "teacher": {
+   "id": "teacher",
+   "title": "ГОСТ 18313-93",
+   "edition": "ГОСТ 18313-93",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_В_Эргономика_и_Ростовые_группы\\GOST_18313-93_teacher_desks.pdf",
+   "sha256": "d91a65e575955316c4b2e04ea1450b8fb0541aedd8083cc7cb18d500e10f459d",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "active",
+     "url": "https://new-shop.ksm.kz/catalog/document/35622/",
+     "checkedAt": "2026-10-17",
+     "effectiveFrom": "1993-10-21",
+     "note": "Применяется по Соглашению СНГ от 13.03.1992"
+    },
+    "RF": {
+     "status": "active",
+     "url": "https://protect.gost.ru/gost/details/80cefb77-f529-468d-afdc-f733ab7d51e8",
+     "checkedAt": "2026-10-17",
+     "order": "Приказ № 111 от 18.04.1994"
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/35622/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately."
+  },
+  "demonstration": {
+   "id": "demonstration",
+   "title": "ГОСТ 18607-93",
+   "edition": "ГОСТ 18607-93",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_В_Эргономика_и_Ростовые_группы\\GOST_18607-93_demonstration_tables_official.pdf",
+   "sha256": "dec3384fb49d3517fa8b40aed869eaf6f9920037a95b9030e38a47f8725a6265",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "active",
+     "url": "https://new-shop.ksm.kz/catalog/document/35625/",
+     "checkedAt": "2026-10-17",
+     "effectiveFrom": "1993-10-21",
+     "note": "Применяется по Соглашению СНГ от 13.03.1992"
+    },
+    "RF": {
+     "status": "active",
+     "url": "https://protect.gost.ru/gost/details/fd7e8976-91d9-4f42-accc-94ca831a540c",
+     "checkedAt": "2026-10-17",
+     "order": "Приказ № 110 от 18.04.1994"
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/35625/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately.",
+   "downloadUrl": "https://files.stroyinf.ru/Data2/1/4294834/4294834623.pdf",
+   "downloadedProvenancePath": "<WORK>\\99_Служебное\\Система_библиотеки_КД_TROYA\\Нормативная_проверка_2026-10-14\\norms-sol\\GOST_18607-93_official_scan.pdf",
+   "printNote": "Приставные столы, b1 «700—900» (PDF стр. 3): вторая цифра в скане повреждена, текстовый слой даёт «730»; по форме — «0». В шифраторе не используется."
+  },
+  "laboratory": {
+   "id": "laboratory",
+   "title": "ГОСТ 18314-93",
+   "edition": "ГОСТ 18314-93",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_В_Эргономика_и_Ростовые_группы\\GOST_18314-93_laboratory_desks.pdf",
+   "sha256": "9b16ffb9cbb209d2f357c916d2b378513695c8842190d79aa0119de573bbae6e",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "active",
+     "url": "https://new-shop.ksm.kz/catalog/document/35623/",
+     "checkedAt": "2026-10-17",
+     "effectiveFrom": "1993-10-21",
+     "note": "Применяется по Соглашению СНГ от 13.03.1992; в перечне к ТР ТС 025/2012, разд. II, п. 24"
+    },
+    "RF": {
+     "status": "active",
+     "url": "https://protect.gost.ru/gost/details/1f2b21e6-ba7e-4f13-bc64-da0924f088f3",
+     "checkedAt": "2026-10-17",
+     "order": "Приказ № 111 от 18.04.1994"
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/35623/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately."
+  },
+  "dining": {
+   "id": "dining",
+   "title": "ГОСТ 20902-95",
+   "edition": "ГОСТ 20902-95",
+   "path": "<СЕРВЕР>\\Конструкторский отдел\\_Нормативная база\\Группа_В_Эргономика_и_Ростовые_группы\\GOST_20902-95_school_dining_tables.pdf",
+   "sha256": "42351f0fe5a0488d7e5e056e9015aa85e24410db3e7a12c9952ff66a329dc463",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "active",
+     "url": "https://new-shop.ksm.kz/catalog/document/35654/",
+     "checkedAt": "2026-10-17",
+     "note": "Применяется по Соглашению СНГ от 13.03.1992"
+    },
+    "RF": {
+     "status": "active",
+     "url": "https://protect.gost.ru/gost/details/e13b3065-cbfc-4772-94bb-80bffcef249b",
+     "checkedAt": "2026-10-17",
+     "order": "Приказ № 127 от 28.02.1996"
+    }
+   },
+   "url": "https://new-shop.ksm.kz/catalog/document/35654/",
+   "dimensionEvidence": "Primary published standard PDF; listed pages visually inspected. Catalog status checked separately."
+  },
+  "sanitary76": {
+   "id": "sanitary76",
+   "title": "Приказ МЗ РК № ҚР ДСМ-76, санитарные правила для объектов образования",
+   "edition": "Актуальная редакция на adilet; последнее изменение — приказ МЗ РК № 83 от 24.07.2026 (пп. 4, 5, 6, 10, 19, 21, 42, 92, 101); пп. 80–82, 93 и прил. 5 не менялись. PDF в нормативной базе — редакция по 14.08.2025",
+   "url": "https://old.adilet.zan.kz/rus/docs/V2100023890",
+   "path": "<WORK>\\99_Служебное\\Система_библиотеки_КД_TROYA\\Нормативная_проверка_2026-10-14\\catalog-sol\\V2100023890.web.html",
+   "sha256": "f20c31dc053fedd8b161e03f64599414e7e9a4be043b822d32fc3e511be61260",
+   "checkedAt": "2026-10-14",
+   "statusByMarket": {
+    "RK": {
+     "status": "active",
+     "updatedAt": "2026-07-24",
+     "url": "https://old.adilet.zan.kz/rus/docs/V2100023890/info",
+     "checkedAt": "2026-10-17"
+    }
+   },
+   "dimensionEvidence": "Официальный HTML, приложение 5, таблица размеров; допуск не указан."
+  }
+ },
+ "systems": {
+  "rk_gost93": {
+   "id": "rk_gost93",
+   "label": "ГОСТ РК: 11015-93 / 11016-93",
+   "market": "RK",
+   "groups": [
+    {
+     "group": 1,
+     "tableColor": "Оранжевый",
+     "chairColor": "Оранжевый",
+     "tableStature": "Св.1000 до1150",
+     "chairStature": "Св.1000 до1150",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 460,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 260,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 240,
+      "max": 260,
+      "nominal": 260,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 250,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 450,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 2,
+     "tableColor": "Фиолетовый",
+     "chairColor": "Фиолетовый",
+     "tableStature": "Св.1150 до1300",
+     "chairStature": "Св.1150 до1300",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 520,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 300,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 270,
+      "max": 290,
+      "nominal": 290,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 270,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 3,
+     "tableColor": "Жёлтый",
+     "chairColor": "Жёлтый",
+     "tableStature": "Св.1300 до1450",
+     "chairStature": "Св.1300 до1450",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 580,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 340,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 310,
+      "max": 330,
+      "nominal": 330,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 290,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 4,
+     "tableColor": "Красный",
+     "chairColor": "Красный",
+     "tableStature": "Св.1450 до1600",
+     "chairStature": "Св.1450 до1600",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 640,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 380,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 340,
+      "max": 360,
+      "nominal": 360,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 320,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 5,
+     "tableColor": "Зелёный",
+     "chairColor": "Зелёный",
+     "tableStature": "Св.1600 до1750",
+     "chairStature": "Св.1600 до1750",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 700,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 420,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 360,
+      "max": 380,
+      "nominal": 380,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 340,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 6,
+     "tableColor": "Голубой",
+     "chairColor": "Голубой",
+     "tableStature": "Св.1750",
+     "chairStature": "Св.1750",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 760,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 380,
+      "max": 400,
+      "nominal": 400,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 360,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     },
+     "statureNote": "Так напечатано в ГОСТ 11015-93 и 11016-93, табл. 1 (PDF стр. 2): верхней границы нет; 1850 — нижняя граница № 7 «Св. 1850». В ГОСТ 11016-2024 у № 6 — «Св. 1750 до 1850»."
+    },
+    {
+     "group": 7,
+     "tableColor": "Чёрный",
+     "chairColor": "Чёрный",
+     "tableStature": "Св.1850",
+     "chairStature": "Св.1850",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 820,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 500,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 400,
+      "max": 420,
+      "nominal": 420,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 360,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    }
+   ],
+   "historical": false,
+   "scope": "Ученические столы и стулья: проверка выбранных функциональных размеров, не сертификация изделия."
+  },
+  "rk_en2019": {
+   "id": "rk_en2019",
+   "label": "СТ РК EN 1729-1-2019",
+   "market": "RK",
+   "groups": [
+    {
+     "group": 0,
+     "tableColor": "Белый",
+     "chairColor": "Белый",
+     "tableStature": "800–950",
+     "chairStature": "800–950",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 400,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 210,
+      "tolerance": 10
+     },
+     "seatDepth": null,
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 210,
+      "tolerance": null
+     },
+     "tableDepth": null,
+     "tableFrontWidth": null
+    },
+    {
+     "group": 1,
+     "tableColor": "Оранжевый",
+     "chairColor": "Оранжевый",
+     "tableStature": "930–1160",
+     "chairStature": "930–1160",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 260,
+      "tolerance": 10
+     },
+     "seatDepth": null,
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 240,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 2,
+     "tableColor": "Фиолетовый",
+     "chairColor": "Фиолетовый",
+     "tableStature": "1080–1210",
+     "chairStature": "1080–1210",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 530,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 310,
+      "tolerance": 10
+     },
+     "seatDepth": null,
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 280,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 3,
+     "tableColor": "Жёлтый",
+     "chairColor": "Жёлтый",
+     "tableStature": "1190–1420",
+     "chairStature": "1190–1420",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 590,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 350,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 300,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 320,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 4,
+     "tableColor": "Красный",
+     "chairColor": "Красный",
+     "tableStature": "1330–1590",
+     "chairStature": "1330–1590",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 640,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 380,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 340,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 340,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 5,
+     "tableColor": "Зелёный",
+     "chairColor": "Зелёный",
+     "tableStature": "1460–1765",
+     "chairStature": "1460–1765",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 710,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 430,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 380,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 360,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 6,
+     "tableColor": "Голубой",
+     "chairColor": "Синий",
+     "tableStature": "1590–1880",
+     "chairStature": "1590–1880",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 760,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 420,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 380,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     },
+     "colorNote": "В СТ РК EN 1729-1-2019 цвет размера 6 — «Голубой» в табл. A.2 (столы) и «Синий» в табл. A.1 (стулья): дефект перевода, код один."
+    },
+    {
+     "group": 7,
+     "tableColor": "Коричневый",
+     "chairColor": "Коричневый",
+     "tableStature": "1740–2070",
+     "chairStature": "1740–2070",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 820,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 510,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 400,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    }
+   ],
+   "historical": false,
+   "scope": "Ученические столы и стулья: проверка выбранных функциональных размеров, не сертификация изделия."
+  },
+  "eu_en2015": {
+   "id": "eu_en2015",
+   "label": "Европа: EN 1729-1:2015 + AC:2016",
+   "market": "EU",
+   "groups": [
+    {
+     "group": 0,
+     "tableColor": "Белый",
+     "chairColor": "Белый",
+     "tableStature": "800–950",
+     "chairStature": "800–950",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 400,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 210,
+      "tolerance": 10
+     },
+     "seatDepth": null,
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 210,
+      "tolerance": null
+     },
+     "tableDepth": null,
+     "tableFrontWidth": null
+    },
+    {
+     "group": 1,
+     "tableColor": "Оранжевый",
+     "chairColor": "Оранжевый",
+     "tableStature": "930–1160",
+     "chairStature": "930–1160",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 260,
+      "tolerance": 10
+     },
+     "seatDepth": null,
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 240,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 2,
+     "tableColor": "Фиолетовый",
+     "chairColor": "Фиолетовый",
+     "tableStature": "1080–1210",
+     "chairStature": "1080–1210",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 530,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 310,
+      "tolerance": 10
+     },
+     "seatDepth": null,
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 280,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 3,
+     "tableColor": "Жёлтый",
+     "chairColor": "Жёлтый",
+     "tableStature": "1190–1420",
+     "chairStature": "1190–1420",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 590,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 350,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 300,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 320,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 4,
+     "tableColor": "Красный",
+     "chairColor": "Красный",
+     "tableStature": "1330–1590",
+     "chairStature": "1330–1590",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 640,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 380,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 340,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 340,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 5,
+     "tableColor": "Зелёный",
+     "chairColor": "Зелёный",
+     "tableStature": "1460–1765",
+     "chairStature": "1460–1765",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 710,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 430,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 380,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 360,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 6,
+     "tableColor": "Голубой",
+     "chairColor": "Синий",
+     "tableStature": "1590–1880",
+     "chairStature": "1590–1880",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 760,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 420,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 380,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     },
+     "colorNote": "В СТ РК EN 1729-1-2019 цвет размера 6 — «Голубой» в табл. A.2 (столы) и «Синий» в табл. A.1 (стулья): дефект перевода, код один."
+    },
+    {
+     "group": 7,
+     "tableColor": "Коричневый",
+     "chairColor": "Коричневый",
+     "tableStature": "1740–2070",
+     "chairStature": "1740–2070",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, h1; PDF стр.17",
+      "unit": "mm",
+      "value": 820,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 15,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, h8; методика ПИШС; PDF стр.15",
+      "unit": "mm",
+      "value": 510,
+      "tolerance": 10
+     },
+     "seatDepth": {
+      "kind": "nominal",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, эффективная глубина t4; PDF стр.16",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": 25
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 16,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.1, b3; PDF стр.16",
+      "unit": "mm",
+      "min": 400,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, t1; условное уменьшение до400 для групп1–3 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "en1729",
+      "pdfPage": 17,
+      "reference": "СТ РК EN 1729-1-2019 / EN 1729-1:2015, прил.А, табл.А.2, w1; условное уменьшение до550 для групп1–4 требует подтверждения; PDF стр.17",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    }
+   ],
+   "historical": false,
+   "scope": "Ученические столы и стулья: проверка выбранных функциональных размеров, не сертификация изделия."
+  },
+  "rf_gost2026": {
+   "id": "rf_gost2026",
+   "label": "РФ: ГОСТ 35278-2025 / 11016-2024",
+   "market": "RF",
+   "groups": [
+    {
+     "group": 0,
+     "tableColor": "Белый",
+     "chairColor": null,
+     "tableStature": "800–950",
+     "chairStature": null,
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, h1; PDF стр.8",
+      "unit": "mm",
+      "value": 400,
+      "tolerance": 20
+     },
+     "seatHeight": null,
+     "seatDepth": null,
+     "seatWidth": null,
+     "tableDepth": null,
+     "tableFrontWidth": null
+    },
+    {
+     "group": 1,
+     "tableColor": "Оранжевый",
+     "chairColor": "Оранжевый",
+     "tableStature": "930–1160",
+     "chairStature": "Св.1000 до1150",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, h1; PDF стр.8",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, п.4.2, табл.2, h5; PDF стр.8",
+      "unit": "mm",
+      "value": 260,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.8",
+      "unit": "mm",
+      "min": 240,
+      "max": 260,
+      "nominal": 260,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, b3; PDF стр.8",
+      "unit": "mm",
+      "min": 250,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.8",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 9,
+      "reference": "ГОСТ 35278-2025, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.9",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 2,
+     "tableColor": "Фиолетовый",
+     "chairColor": "Фиолетовый",
+     "tableStature": "1080–1210",
+     "chairStature": "Св.1150 до1300",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, h1; PDF стр.8",
+      "unit": "mm",
+      "value": 520,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, п.4.2, табл.2, h5; PDF стр.8",
+      "unit": "mm",
+      "value": 300,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.8",
+      "unit": "mm",
+      "min": 270,
+      "max": 290,
+      "nominal": 290,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, b3; PDF стр.8",
+      "unit": "mm",
+      "min": 270,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.8",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 9,
+      "reference": "ГОСТ 35278-2025, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.9",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 3,
+     "tableColor": "Жёлтый",
+     "chairColor": "Жёлтый",
+     "tableStature": "1190–1420",
+     "chairStature": "Св.1300 до1450",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, h1; PDF стр.8",
+      "unit": "mm",
+      "value": 580,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, п.4.2, табл.2, h5; PDF стр.8",
+      "unit": "mm",
+      "value": 340,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.8",
+      "unit": "mm",
+      "min": 310,
+      "max": 330,
+      "nominal": 330,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, b3; PDF стр.8",
+      "unit": "mm",
+      "min": 290,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.8",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null,
+      "conditionalMinimum": 400,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание2"
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 9,
+      "reference": "ГОСТ 35278-2025, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.9",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 4,
+     "tableColor": "Красный",
+     "chairColor": "Красный",
+     "tableStature": "1330–1590",
+     "chairStature": "Св.1450 до1600",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, h1; PDF стр.8",
+      "unit": "mm",
+      "value": 640,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, п.4.2, табл.2, h5; PDF стр.8",
+      "unit": "mm",
+      "value": 380,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.8",
+      "unit": "mm",
+      "min": 340,
+      "max": 360,
+      "nominal": 360,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, b3; PDF стр.8",
+      "unit": "mm",
+      "min": 320,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.8",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 9,
+      "reference": "ГОСТ 35278-2025, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.9",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null,
+      "conditionalMinimum": 550,
+      "condition": "Подтвердить условия обучения (EN) / согласование заказчика (ГОСТ35278), приложениеА табл.А.2 либо табл.2, примечание3"
+     }
+    },
+    {
+     "group": 5,
+     "tableColor": "Зелёный",
+     "chairColor": "Зелёный",
+     "tableStature": "1460–1765",
+     "chairStature": "Св.1600 до1750",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, h1; PDF стр.8",
+      "unit": "mm",
+      "value": 700,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, п.4.2, табл.2, h5; PDF стр.8",
+      "unit": "mm",
+      "value": 420,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.8",
+      "unit": "mm",
+      "min": 360,
+      "max": 380,
+      "nominal": 380,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, b3; PDF стр.8",
+      "unit": "mm",
+      "min": 340,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.8",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 9,
+      "reference": "ГОСТ 35278-2025, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.9",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 6,
+     "tableColor": "Голубой",
+     "chairColor": "Голубой",
+     "tableStature": "1590–1880",
+     "chairStature": "Св.1750 до1850",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, h1; PDF стр.8",
+      "unit": "mm",
+      "value": 760,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, п.4.2, табл.2, h5; PDF стр.8",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.8",
+      "unit": "mm",
+      "min": 380,
+      "max": 400,
+      "nominal": 400,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, b3; PDF стр.8",
+      "unit": "mm",
+      "min": 360,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.8",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 9,
+      "reference": "ГОСТ 35278-2025, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.9",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 7,
+     "tableColor": "Коричневый",
+     "chairColor": "Коричневый",
+     "tableStature": "1740–2070",
+     "chairStature": "Св.1850",
+     "tableHeight": {
+      "kind": "nominal",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, h1; PDF стр.8",
+      "unit": "mm",
+      "value": 820,
+      "tolerance": 20
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, п.4.2, табл.2, h5; PDF стр.8",
+      "unit": "mm",
+      "value": 500,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.8",
+      "unit": "mm",
+      "min": 400,
+      "max": 420,
+      "nominal": 420,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016_2024",
+      "pdfPage": 8,
+      "reference": "ГОСТ 11016-2024, табл.2, b3; PDF стр.8",
+      "unit": "mm",
+      "min": 360,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 8,
+      "reference": "ГОСТ 35278-2025, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.8",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost35278",
+      "pdfPage": 9,
+      "reference": "ГОСТ 35278-2025, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.9",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    }
+   ],
+   "historical": false,
+   "scope": "Ученические столы и стулья: проверка выбранных функциональных размеров, не сертификация изделия."
+  },
+  "historical_gost93": {
+   "id": "historical_gost93",
+   "label": "ГОСТ -93: историческая справка для РФ",
+   "market": "RF",
+   "groups": [
+    {
+     "group": 1,
+     "tableColor": "Оранжевый",
+     "chairColor": "Оранжевый",
+     "tableStature": "Св.1000 до1150",
+     "chairStature": "Св.1000 до1150",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 460,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 260,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 240,
+      "max": 260,
+      "nominal": 260,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 250,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 450,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 2,
+     "tableColor": "Фиолетовый",
+     "chairColor": "Фиолетовый",
+     "tableStature": "Св.1150 до1300",
+     "chairStature": "Св.1150 до1300",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 520,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 300,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 270,
+      "max": 290,
+      "nominal": 290,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 270,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 3,
+     "tableColor": "Жёлтый",
+     "chairColor": "Жёлтый",
+     "tableStature": "Св.1300 до1450",
+     "chairStature": "Св.1300 до1450",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 580,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 340,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 310,
+      "max": 330,
+      "nominal": 330,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 290,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 4,
+     "tableColor": "Красный",
+     "chairColor": "Красный",
+     "tableStature": "Св.1450 до1600",
+     "chairStature": "Св.1450 до1600",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 640,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 380,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 340,
+      "max": 360,
+      "nominal": 360,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 320,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 5,
+     "tableColor": "Зелёный",
+     "chairColor": "Зелёный",
+     "tableStature": "Св.1600 до1750",
+     "chairStature": "Св.1600 до1750",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 700,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 420,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 360,
+      "max": 380,
+      "nominal": 380,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 340,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    },
+    {
+     "group": 6,
+     "tableColor": "Голубой",
+     "chairColor": "Голубой",
+     "tableStature": "Св.1750",
+     "chairStature": "Св.1750",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 760,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 460,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 380,
+      "max": 400,
+      "nominal": 400,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 360,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     },
+     "statureNote": "Так напечатано в ГОСТ 11015-93 и 11016-93, табл. 1 (PDF стр. 2): верхней границы нет; 1850 — нижняя граница № 7 «Св. 1850». В ГОСТ 11016-2024 у № 6 — «Св. 1750 до 1850»."
+    },
+    {
+     "group": 7,
+     "tableColor": "Чёрный",
+     "chairColor": "Чёрный",
+     "tableStature": "Св.1850",
+     "chairStature": "Св.1850",
+     "tableHeight": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, п.2.2, табл.2, h1 (не менее); PDF стр.2",
+      "unit": "mm",
+      "min": 820,
+      "tolerance": null
+     },
+     "seatHeight": {
+      "kind": "nominal",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, п.2.2, табл.2, h5; PDF стр.2",
+      "unit": "mm",
+      "value": 500,
+      "tolerance": null
+     },
+     "seatDepth": {
+      "kind": "range",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, эффективная глубина t4; отклонение минус20; PDF стр.2",
+      "unit": "mm",
+      "min": 400,
+      "max": 420,
+      "nominal": 420,
+      "tolerance": {
+       "minus": 20,
+       "plus": 0
+      }
+     },
+     "seatWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11016",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11016-93, табл.2, b3; PDF стр.2",
+      "unit": "mm",
+      "min": 360,
+      "tolerance": null
+     },
+     "tableDepth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 2,
+      "reference": "ГОСТ 11015-93, табл.2, t1; условия уменьшения проверяются отдельно; PDF стр.2",
+      "unit": "mm",
+      "min": 500,
+      "tolerance": null
+     },
+     "tableFrontWidth": {
+      "kind": "minimum",
+      "sourceId": "gost11015",
+      "pdfPage": 3,
+      "reference": "ГОСТ 11015-93, табл.2, ширина на одного учащегося / b1 одноместного стола; PDF стр.3",
+      "unit": "mm",
+      "min": 600,
+      "tolerance": null
+     }
+    }
+   ],
+   "historical": true,
+   "scope": "Ученические столы и стулья: проверка выбранных функциональных размеров, не сертификация изделия."
+  }
+ },
+ "sanitary76": {
+  "scope": "Отдельная санитарная сверка для РК; номера мебели не приравниваются номерам EN автоматически.",
+  "measurementMethods": {
+   "tableHeight": "Высота над полом крышки края стола, обращенного к обучающему",
+   "seatHeight": "Высота над полом переднего края сидения"
+  },
+  "groups": [
+   {
+    "group": 1,
+    "tableHeight": {
+     "kind": "nominal",
+     "value": 460,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 1",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом крышки края стола, обращенного к обучающему"
+    },
+    "seatHeight": {
+     "kind": "nominal",
+     "value": 260,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 1",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом переднего края сидения"
+    }
+   },
+   {
+    "group": 2,
+    "tableHeight": {
+     "kind": "nominal",
+     "value": 520,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 2",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом крышки края стола, обращенного к обучающему"
+    },
+    "seatHeight": {
+     "kind": "nominal",
+     "value": 300,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 2",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом переднего края сидения"
+    }
+   },
+   {
+    "group": 3,
+    "tableHeight": {
+     "kind": "nominal",
+     "value": 580,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 3",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом крышки края стола, обращенного к обучающему"
+    },
+    "seatHeight": {
+     "kind": "nominal",
+     "value": 340,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 3",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом переднего края сидения"
+    }
+   },
+   {
+    "group": 4,
+    "tableHeight": {
+     "kind": "nominal",
+     "value": 640,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 4",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом крышки края стола, обращенного к обучающему"
+    },
+    "seatHeight": {
+     "kind": "nominal",
+     "value": 380,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 4",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом переднего края сидения"
+    }
+   },
+   {
+    "group": 5,
+    "tableHeight": {
+     "kind": "nominal",
+     "value": 700,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 5",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом крышки края стола, обращенного к обучающему"
+    },
+    "seatHeight": {
+     "kind": "nominal",
+     "value": 420,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 5",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом переднего края сидения"
+    }
+   },
+   {
+    "group": 6,
+    "tableHeight": {
+     "kind": "nominal",
+     "value": 760,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 6",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом крышки края стола, обращенного к обучающему"
+    },
+    "seatHeight": {
+     "kind": "nominal",
+     "value": 460,
+     "tolerance": null,
+     "sourceId": "sanitary76",
+     "reference": "ДСМ-76, приложение 5, таблица размеров мебели, номер 6",
+     "unit": "mm",
+     "measurementMethod": "Высота над полом переднего края сидения"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "Допуски контрольных шаблонов не являются допусками размеров мебели.",
+  "Санитарные требования проверяются отдельно; системы EN, ГОСТ и санитарные таблицы не объединяются.",
+  "Высоты ученической мебели не вычисляются и не подставляются в определение изделия.",
+  "Рост без обуви: диапазоны ГОСТ35278 и ГОСТ11016 различаются; показаны отдельно.",
+  "Неуказанный допуск хранится как null, не как ±0.",
+  "Аудит 17.10.2026: все высоты, рост и цвета по номерам сверены с PDF нормативной базы; отчёт — <WORK>\\99_Служебное\\Аудит_нормативной_базы_2026-10-17\\Аудит_нормативной_базы_2026-10-17.md."
+ ]
+}
