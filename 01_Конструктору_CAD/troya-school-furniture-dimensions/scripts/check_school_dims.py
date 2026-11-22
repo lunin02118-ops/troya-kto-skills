@@ -54,6 +54,8 @@ def fmt_req(v):
         return "—"
     k = v.get("kind")
     tol = v.get("tolerance")
+    if k == "info":
+        return "в норме не задано"
     if k == "minimum":
         return f"≥ {v['min']:g}"
     if k == "maximum":
@@ -78,6 +80,8 @@ def judge(v, actual):
         return "—", ""
     k = v.get("kind")
     tol = v.get("tolerance")
+    if k == "info":
+        return "—", "в норме не задано"
     if k == "minimum":
         d = actual - v["min"]
         return ("OK" if d >= -EPS else "НЕТ"), f"{d:+.1f}"
@@ -116,24 +120,31 @@ CHAIR_FIELDS = [("seatHeight", "h8", "высота сиденья"),
                 ("seatWidth", "b3", "ширина сиденья")]
 
 
-def leg_width_req(norms, legroom_id, group):
+def leg_width_req(norms, legroom_id, group, regulated=None):
     lr = norms["legroom"][legroom_id]
     if legroom_id == "gost11015":
-        row = lr["groups"].get(str(group))
+        # п. 2.5: в регулируемом столе всё, кроме h1 и h2, — как у номера-базы (7 или 5), в том числе b2
+        base = (lr.get("regulated", {}).get("ranges") or {}).get(regulated) if regulated else None
+        row = lr["groups"].get(str(base or group))
         if not row:
             return None
+        note = f"; регулируемый {regulated} — по п. 2.5 как у номера {base}" if base else ""
         return {"kind": "minimum", "min": row["b2"], "tolerance": None,
-                "reference": "ГОСТ 11015-93, табл. 2, b2 (между опорными элементами на одно место); PDF стр. 3"}
+                "reference": "ГОСТ 11015-93, табл. 2, b2 (между опорными элементами на одно место); PDF стр. 3" + note}
     w = lr.get("legWidthPerSeat")
     if not w:
         return None
     ref = f"{lr['title']}, {w.get('where', '')}"
+    if group in (w.get("notSetForGroups") or []):
+        return {"kind": "info", "min": None, "tolerance": None,
+                "reference": ref + f"; для группы {group} в норме прочерк — ширина не задана"}
     note = ""
     red = w.get("reducedByAgreement")
     if red and group in red["groups"]:
         note = f"; по согласованию с заказчиком до {red['min']}"
-    if w.get("reducedIfTeachingRequires"):
-        note = f"; до {w['reducedIfTeachingRequires']} только если этого требуют условия обучения"
+    rt = w.get("reducedIfTeachingRequires")
+    if rt and group in (w.get("reducedGroups") or []):
+        note = f"; до {rt} только если этого требуют условия обучения"
     return {"kind": "minimum", "min": w["min"], "tolerance": None, "reference": ref + note}
 
 
@@ -188,7 +199,7 @@ def cmd_norms(a, norms):
                   f"; {tpl['where']}")
             for w in tpl["warnings"]:
                 print(f"     ! {w}")
-            lw = leg_width_req(norms, lid, a.group)
+            lw = leg_width_req(norms, lid, a.group, a.regulated)
             if lw:
                 print(f"     ширина между опорами на место {fmt_req(lw)} — {lw['reference']}")
     if a.market == "RK" and a.item in ("table", "chair", "all"):
@@ -235,7 +246,7 @@ def cmd_check(a, norms, fields, actuals):
             for lid in m["legroom"] + m.get("legroomReference", []):
                 if norms["legroom"][lid]["sourceId"] != src:
                     continue
-                lw = leg_width_req(norms, lid, a.group)
+                lw = leg_width_req(norms, lid, a.group, getattr(a, "regulated", None))
                 if lw:
                     st, d = judge(lw, actuals["leg"])
                     found.append(st)
@@ -291,8 +302,10 @@ def template_for(norms, legroom_id, group, regulated=None, assume=None, strict=T
     else:
         verts = []
         for t, h in lr["vertices"]:
-            verts.append((float(vals[t]) if isinstance(t, str) else float(t),
-                          float(vals[h]) if isinstance(h, str) else float(h)))
+            p = (float(vals[t]) if isinstance(t, str) else float(t),
+                 float(vals[h]) if isinstance(h, str) else float(h))
+            if not verts or verts[-1] != p:  # ГОСТ 11015 № 1: h2 = h3 — без повтора точки
+                verts.append(p)
     vals.pop("b2", None)
     return {"id": legroom_id, "title": lr["title"], "shape": lr["shape"], "where": lr["where"],
             "values": {k: v for k, v in vals.items() if v is not None},
@@ -568,6 +581,7 @@ def main():
     s.add_argument("--t1", type=float)
     s.add_argument("--w1", type=float)
     s.add_argument("--leg-width", type=float, dest="leg", help="ширина между опорами на одно место")
+    s.add_argument("--regulated", help="диапазон регулируемого стола, напр. 3-5 (ГОСТ 11015 п. 2.5: b2 от номера-базы)")
     s.add_argument("--system", help="одна система из ТЗ: rf_gost2026, rk_gost93, rk_en2019, eu_en2015")
 
     s = sp.add_parser("chair")
